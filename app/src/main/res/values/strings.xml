@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">ReconPulse OSINT</string>
+    <string name="header_subtitle">OPEN-SOURCE INTELLIGENCE &amp; DORK ENGINE</string>
+    <string name="tab_username">Username</string>
+    <string name="tab_email">Email</string>
+    <string name="tab_phone">Phone</string>
+    <string name="tab_dork_lab">Dork Lab</string>
+    <string name="tab_cases">Saved Log</string>
+    <string name="input_hint_username">Enter target handle (e.g., torvalds, jack)...</string>
+    <string name="input_hint_email">Enter email address (e.g., security@github.com)...</string>
+    <string name="input_hint_phone">Enter phone with country code (e.g., +1 415 555 0199)...</string>
+    <string name="action_run_recon">RUN RECONNAISSANCE</string>
+    <string name="action_running_probes">PROBING LIVE ENDPOINTS...</string>
+    <string name="section_dork_addons">OPTIONAL GOOGLE DORK ADD-ONS</string>
+    <string name="section_search_engine">AUTOMATED SEARCH ENGINE</string>
+    <string name="section_live_telemetry">LIVE TELEMETRY &amp; DIRECT PROBES</string>
+    <string name="section_generated_dorks">GENERATED DORK URL MATRIX</string>
+    <string name="action_open_url">Execute</string>
+    <string name="action_copy_query">Copy Dork</string>
+    <string name="action_copy_url">Copy URL</string>
+    <string name="action_batch_export">Export Full OSINT Dossier</string>
+    <string name="action_add_custom_dork">New Custom Dork Add-On</string>
+    <string name="empty_recon_title">Ready for Target Acquisition</string>
+    <string name="empty_recon_subtitle">Enter a username, email address, or phone number above, toggle your desired Google Dork add-ons, and launch live reconnaissance.</string>
+    <string name="empty_history_title">No Saved Recon Logs Yet</string>
+    <string name="empty_history_subtitle">Every reconnaissance scan is automatically logged locally so you can revisit dork URLs, pivot between identifiers, or export reports.</string>
+</resources>

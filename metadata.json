@@ -1,0 +1,6 @@
+{
+  "name": "ReconPulse OSINT",
+  "description": "Powerful OSINT username, email, and phone reconnaissance workbench with automated live platform probes, DNS/MX telemetry, and customizable Google/Bing/DuckDuckGo dork URL generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
